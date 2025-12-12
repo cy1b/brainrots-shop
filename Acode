@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html dir="rtl">
+<head>
+    <title>Brainrot Shop</title>
+    <style>
+        body { 
+            font-family: Arial; 
+            background: #f0f0f0; 
+            padding: 20px; 
+            text-align: center; 
+        }
+        .card {
+            background: white;
+            border-radius: 15px;
+            padding: 20px;
+            margin: 15px auto;
+            max-width: 400px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        img { 
+            width: 100px; 
+            height: 100px; 
+            border-radius: 10px; 
+        }
+        button {
+            background: #4CAF50;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 25px;
+            font-size: 16px;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+        button:hover {
+            background: #45a049;
+        }
+    </style>
+</head>
+<body>
+    <h1>🦊 متجر Brainrot</h1>
+    <h3>اختر حيوانك المفضل!</h3>
+    
+    <div class="card">
+        <img src="https://cdn-icons-png.flaticon.com/512/1998/1998678.png" alt="قط">
+        <h2>القط الدماغي الأزرق</h2>
+        <p>سريع وذكي - بلون أزرق جذاب</p>
+        <p><strong>السعر: 150 روبوكس</strong></p>
+        <button onclick="buyItem('القط الأزرق', 150)">🛒 شراء الآن</button>
+    </div>
+    
+    <div class="card">
+        <img src="https://cdn-icons-png.flaticon.com/512/1998/1998706.png" alt="كلب">
+        <h2>الكلب الدماغي الأحمر</h2>
+        <p>قوي ومخلص - بلون أحمر ناري</p>
+        <p><strong>السعر: 200 روبوكس</strong></p>
+        <button onclick="buyItem('الكلب الأحمر', 200)">🛒 شراء الآن</button>
+    </div>
+    
+    <script>
+        function buyItem(name, price) {
+            alert("تمت إضافة " + name + " إلى سلة الشراء!\nالسعر: " + price + " روبوكس");
+            // هنا يمكنك إضافة رابط شراء Roblox الحقيقي لاحقاً
+            // window.open("https://www.roblox.com/games/...", "_blank");
+        }
+        
+        // رسالة ترحيب
+        setTimeout(function() {
+            alert("مرحباً في متجر Brainrot! 🎮");
+        }, 1000);
+    </script>
+</body>
+</html>
